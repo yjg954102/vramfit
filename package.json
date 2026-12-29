@@ -1,0 +1,31 @@
+{
+  "name": "vramfit",
+  "version": "1.0.0",
+  "description": "Local LLM VRAM calculator (GQA & DeepSeek MLA KV cache, -np parallel slots, -ot hybrid MoE CPU offload, decode tg128 vs prompt prefill pp512).",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/formula.mjs",
+  "bin": {
+    "vramfit": "./bin/vramfit.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "vram",
+    "local-llm",
+    "llama-cpp",
+    "kv-cache",
+    "mla",
+    "gqa",
+    "moe",
+    "deepseek-r1",
+    "qwen3",
+    "ollama"
+  ],
+  "homepage": "https://vram-fit.pages.dev/",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
